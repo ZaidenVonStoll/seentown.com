@@ -1,0 +1,5 @@
+# Seentown — every crawler is welcome, including AI search assistants.
+User-agent: *
+Allow: /
+
+Sitemap: https://seentown.com/sitemap.xml

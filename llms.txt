@@ -1,0 +1,17 @@
+# Seentown
+
+> Seentown is a one-person studio based in Forster on the Mid North Coast of New South Wales, Australia, run by Zaiden Von Stoll. It builds websites, sets up Google Business Profiles and local search, and runs Google and Meta ads for Australian service businesses (trades, clinics, accountants and similar), so people nearby can find them.
+
+- Based in Forster, Mid North Coast NSW. Works with businesses in Forster, Tuncurry, Taree, Wingham, Old Bar, Harrington, Gloucester, Port Macquarie, Laurieton, Kempsey and Coffs Harbour, and anywhere in Australia by phone and email.
+- Mid North Coast page: https://seentown.com/mid-north-coast/
+- Starts with a free site check: the business sends its web address and gets back the three things to fix first.
+- Prices are quoted in writing after the site check. Seentown does not promise Google rankings.
+
+## Pages
+- [Home](https://seentown.com/): services, how it works, about, questions
+- [Blog](https://seentown.com/blog/): plain-English guides
+
+## Guides
+- [How to get your business on Google Maps](https://seentown.com/blog/get-your-business-on-google-maps/)
+- [Why your business isn't showing up on Google](https://seentown.com/blog/why-your-business-isnt-showing-on-google/)
+- [What a website for a service business actually needs](https://seentown.com/blog/what-a-service-business-website-needs/)
